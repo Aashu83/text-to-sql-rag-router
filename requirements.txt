@@ -1,0 +1,6 @@
+# Core LLM & embeddings (intentionally no LangChain or vector DB libraries)
+google-genai>=1.0.0
+python-dotenv>=1.0.1
+
+# Testing
+pytest>=8.3.0

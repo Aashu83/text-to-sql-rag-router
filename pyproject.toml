@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "text-to-sql-rag-router"
+version = "0.1.0"
+description = "Query router over SQLite (validated read-only Text-to-SQL) and a from-scratch cosine vector store using Gemini."
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"
